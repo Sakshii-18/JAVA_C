@@ -12,7 +12,6 @@ public class Factorial {
 		return fact;
 		
 	}
-	
 public static void main(String[] args) {
 	Factorial f = new Factorial();
 	Scanner sc = new Scanner(System.in);
