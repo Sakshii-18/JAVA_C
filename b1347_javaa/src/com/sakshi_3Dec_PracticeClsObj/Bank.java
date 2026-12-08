@@ -107,10 +107,10 @@ class Bank {
 			System.out.println("Invalid input");
 		} else if (amount > getBal()) {
 			System.out.println("Insufficient Balance!!");
-		} else if (getacType().equalsIgnoreCase("Saving") && rem < 500) {
-			System.out.println("Cannot withdraw! Minimum balance Rs. 500 required for Saving.");
-		} else if (getacType().equalsIgnoreCase("Current") && rem < 1000) {
-			System.out.println("Cannot withdraw! Minimum balance Rs. 1000 required for Current.");
+		} else if (getacType().equals("Saving") && rem < 500) {
+			System.out.println("Cannot withdraw! Minimum balance Rs. 500 required for Saving");
+		} else if (getacType().equals("Current") && rem < 1000) {
+			System.out.println("Cannot withdraw! Minimum balance Rs. 1000 required for Current");
 		} else {
 			System.out.println("Enter Pin : ");
 			int pin2 = sc.nextInt();
