@@ -12,8 +12,8 @@ public class HStudent {
 	private double fees;
 	
 	public HStudent() {
-		acceptData();
-		display();
+//		acceptData();
+//		display();
 	}
 	
 	public HStudent(int roll , String nm , String classs , char divv , double fee)
@@ -23,7 +23,7 @@ public class HStudent {
 		setCls(classs);
 		setDiv(divv);
 		setFees(fee);
-		display();
+//		display();
 	}
 	public void setRno(int no) {
 		rno = no;
@@ -60,6 +60,21 @@ public class HStudent {
 		return fees;
 	}
 	
+	private static HStudent s[] = new HStudent[2];
+	public static void enterStudData() {
+		for(int i =0;i<s.length;i++) {
+			s[i] = new HStudent();
+			s[i].acceptData();
+		}
+	}
+	
+	public static void displayStud() {
+		int k = 0;
+		while(k<s.length) {
+			s[k].display();
+			k++;
+		}
+	}
 	public void acceptData()
 	{
 		Scanner sc = new Scanner(System.in);
